@@ -1,0 +1,4 @@
+﻿method,K1,K2,K3,K4,matched_comparisons,total_comparisons,provenance
+zero-shot,1.0,1.0,1.0,0.8,24,30,synthetic illustrative values; not measured
+few-shot,1.0,1.0,1.0,0.9333333333333333,28,30,synthetic illustrative values; not measured
+step,1.0,1.0,1.0,0.8666666666666667,26,30,synthetic illustrative values; not measured

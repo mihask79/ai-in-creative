@@ -1,0 +1,65 @@
+[
+  {
+    "subject": "glowing articulated robot arm",
+    "setting": "on a robotics festival poster",
+    "style": "flat vector illustration",
+    "lighting": "glowing blue and amber light",
+    "palette": [
+      "blue",
+      "amber"
+    ],
+    "composition": "centered",
+    "avoid": [
+      "people",
+      "text"
+    ]
+  },
+  {
+    "subject": "industrial robot handling manipulator",
+    "setting": "on an industrial competition poster with empty negative space",
+    "style": "industrial illustration",
+    "lighting": "cold white light",
+    "palette": [
+      "gray",
+      "white"
+    ],
+    "composition": "negative space",
+    "avoid": []
+  },
+  {
+    "subject": "friendly little desktop robot",
+    "setting": "on a desk inside a school club",
+    "style": "3D render",
+    "lighting": "warm lamp light",
+    "palette": [
+      "orange",
+      "white"
+    ],
+    "composition": "centered",
+    "avoid": []
+  },
+  {
+    "subject": "robotic arm lifting luminous orb",
+    "setting": "against a plain dark background",
+    "style": "digital illustration",
+    "lighting": "luminous sphere glow",
+    "palette": [
+      "black",
+      "blue"
+    ],
+    "composition": "close-up",
+    "avoid": []
+  },
+  {
+    "subject": "robot loader beside warehouse shelves",
+    "setting": "inside a warehouse with rows of shelves",
+    "style": "isometric illustration",
+    "lighting": "soft overhead light",
+    "palette": [
+      "gray",
+      "orange"
+    ],
+    "composition": "isometric",
+    "avoid": []
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "method": "zero",
+    "status": "measured",
+    "K1": 1,
+    "K2": 1.0,
+    "K3": 1,
+    "K4": 1
+  },
+  {
+    "method": "few",
+    "status": "measured",
+    "K1": 1,
+    "K2": 1.0,
+    "K3": 1,
+    "K4": 1
+  },
+  {
+    "method": "step",
+    "status": "measured",
+    "K1": 1,
+    "K2": 1.0,
+    "K3": 1,
+    "K4": 1
+  }
+]

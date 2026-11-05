@@ -1,0 +1,35 @@
+{
+  "data_status": "SYNTHETIC, NOT EXPERIMENTAL",
+  "rows": [
+    {
+      "method": "zero-shot",
+      "K1": 1.0,
+      "K2": 1.0,
+      "K3": 1.0,
+      "K4": 0.8,
+      "matched_comparisons": 24,
+      "total_comparisons": 30,
+      "provenance": "synthetic illustrative values; not measured"
+    },
+    {
+      "method": "few-shot",
+      "K1": 1.0,
+      "K2": 1.0,
+      "K3": 1.0,
+      "K4": 0.9333333333333333,
+      "matched_comparisons": 28,
+      "total_comparisons": 30,
+      "provenance": "synthetic illustrative values; not measured"
+    },
+    {
+      "method": "step",
+      "K1": 1.0,
+      "K2": 1.0,
+      "K3": 1.0,
+      "K4": 0.8666666666666667,
+      "matched_comparisons": 26,
+      "total_comparisons": 30,
+      "provenance": "synthetic illustrative values; not measured"
+    }
+  ]
+}

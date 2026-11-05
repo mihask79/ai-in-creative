@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-02T07:46:09.419777+00:00",
+  "variant": 1,
+  "A": "robotic arm poster",
+  "B": "robotic arm poster, flat vector illustration",
+  "target": "flat vector illustration",
+  "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105
+  ],
+  "steps": 1,
+  "guidance": 0,
+  "size": 512,
+  "hypotheses": [
+    "clip_target increases by more than 2s and 1 point",
+    "clip_subject does not decrease by more than 1 point",
+    "edge increases; contrast changes within 10 percent"
+  ],
+  "tolerances": {
+    "clip_target": 1,
+    "clip_subject": 1,
+    "edge": 0.1,
+    "contrast": 0.1
+  }
+}

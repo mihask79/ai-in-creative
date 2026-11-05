@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-05",
+  "producer": "not specified",
+  "model": "not recorded",
+  "mode": "shared-context demonstration with common wording templates",
+  "independent_chats": false,
+  "independent_model_invocations": 0,
+  "answer_files": 9,
+  "objects": 45,
+  "limitations": "Responses composed in one conversation; common wording templates used; K4 does not estimate independent reproducibility; no causal comparison of prompting techniques."
+}

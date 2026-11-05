@@ -1,0 +1,124 @@
+W1102 10:46:05.614000 12264 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+[transformers] `CLIPImageProcessor` requires torchvision (not installed); falling back to `CLIPImageProcessorPil` for backward compatibility. Install torchvision to use the default backend, or import `CLIPImageProcessorPil` directly to silence this warning.
+[transformers] `SiglipImageProcessor` requires torchvision (not installed); falling back to `SiglipImageProcessorPil` for backward compatibility. Install torchvision to use the default backend, or import `SiglipImageProcessorPil` directly to silence this warning.
+[transformers] `Siglip2ImageProcessorFast` is deprecated. The `Fast` suffix for image processors has been removed; use `Siglip2ImageProcessor` instead.
+C:\DONSTU\ai-in-creative-industries\LR05\.venv\Lib\site-packages\diffusers\utils\deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]
+Loading pipeline components...:  20%|##        | 1/5 [00:14<00:57, 14.44s/it]
+Loading pipeline components...:  40%|####      | 2/5 [00:24<00:36, 12.06s/it]
+Loading pipeline components...:  60%|######    | 3/5 [00:25<00:13,  6.66s/it]
+
+Loading weights:   0%|          | 0/372 [00:00<?, ?it/s][A
+
+Loading weights:   4%|4         | 16/372 [00:00<00:03, 117.01it/s][A
+
+Loading weights:  11%|#         | 40/372 [00:00<00:01, 176.24it/s][A
+
+Loading weights:  17%|#7        | 64/372 [00:00<00:01, 183.64it/s][A
+
+Loading weights:  24%|##3       | 88/372 [00:00<00:01, 188.62it/s][A
+
+Loading weights:  32%|###1      | 118/372 [00:00<00:01, 213.71it/s][A
+
+Loading weights:  38%|###7      | 140/372 [00:00<00:01, 184.61it/s][A
+
+Loading weights:  44%|####3     | 162/372 [00:00<00:01, 185.72it/s][A
+
+Loading weights:  49%|####8     | 181/372 [00:00<00:01, 186.58it/s][A
+
+Loading weights:  54%|#####3    | 200/372 [00:01<00:01, 169.47it/s][A
+
+Loading weights:  59%|#####8    | 218/372 [00:01<00:01, 89.95it/s] [A
+
+Loading weights:  62%|######2   | 232/372 [00:01<00:01, 78.03it/s][A
+
+Loading weights:  65%|######5   | 243/372 [00:02<00:01, 71.68it/s][A
+
+Loading weights:  68%|######8   | 253/372 [00:02<00:02, 57.79it/s][A
+
+Loading weights:  70%|#######   | 261/372 [00:03<00:03, 32.47it/s][A
+
+Loading weights:  72%|#######2  | 269/372 [00:03<00:02, 35.79it/s][A
+
+Loading weights:  74%|#######3  | 275/372 [00:03<00:02, 33.31it/s][A
+
+Loading weights:  76%|#######5  | 282/372 [00:03<00:02, 36.43it/s][A
+
+Loading weights:  78%|#######7  | 290/372 [00:03<00:02, 33.53it/s][A
+
+Loading weights:  79%|#######9  | 295/372 [00:04<00:02, 31.49it/s][A
+
+Loading weights:  82%|########1 | 304/372 [00:04<00:01, 34.23it/s][A
+
+Loading weights:  83%|########2 | 308/372 [00:04<00:01, 34.38it/s][A
+
+Loading weights:  84%|########3 | 312/372 [00:04<00:01, 34.05it/s][A
+
+Loading weights:  86%|########6 | 320/372 [00:04<00:01, 40.64it/s][A
+
+Loading weights:  87%|########7 | 325/372 [00:04<00:01, 42.39it/s][A
+
+Loading weights:  91%|######### | 338/372 [00:04<00:00, 45.71it/s][A
+
+Loading weights:  94%|#########4| 350/372 [00:05<00:00, 38.84it/s][A
+Loading weights: 100%|##########| 372/372 [00:05<00:00, 66.90it/s]
+
+Loading pipeline components...:  80%|########  | 4/5 [00:35<00:08,  8.02s/it]
+Loading pipeline components...: 100%|##########| 5/5 [00:36<00:00,  5.75s/it]
+Loading pipeline components...: 100%|##########| 5/5 [00:36<00:00,  7.38s/it]
+You have disabled the safety checker for <class 'diffusers.pipelines.stable_diffusion.pipeline_stable_diffusion.StableDiffusionPipeline'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+A 101 128.62794409994967
+A 102 92.0567061000038
+A 103 83.80775549996179
+A 104 96.8267755000852
+A 105 84.879494599998
+B 101 87.9018417999614
+B 102 83.5231132999761
+B 103 80.83648429997265
+B 104 96.20634209993295
+B 105 80.52325970004313
+
+Loading weights:   0%|          | 0/590 [00:00<?, ?it/s]
+Loading weights:   3%|2         | 16/590 [00:00<00:05, 100.61it/s]
+Loading weights:   5%|5         | 31/590 [00:00<00:04, 122.97it/s]
+Loading weights:   7%|7         | 44/590 [00:00<00:05, 95.04it/s] 
+Loading weights:  10%|9         | 58/590 [00:00<00:04, 108.55it/s]
+Loading weights:  12%|#1        | 70/590 [00:00<00:04, 108.43it/s]
+Loading weights:  14%|#3        | 82/590 [00:00<00:06, 81.80it/s] 
+Loading weights:  16%|#5        | 92/590 [00:01<00:10, 49.61it/s]
+Loading weights:  18%|#7        | 106/590 [00:01<00:08, 56.77it/s]
+Loading weights:  20%|##        | 118/590 [00:01<00:08, 58.80it/s]
+Loading weights:  21%|##1       | 126/590 [00:01<00:07, 59.97it/s]
+Loading weights:  23%|##2       | 135/590 [00:01<00:07, 61.97it/s]
+Loading weights:  24%|##4       | 142/590 [00:02<00:11, 38.57it/s]
+Loading weights:  26%|##6       | 155/590 [00:02<00:09, 47.92it/s]
+Loading weights:  27%|##7       | 162/590 [00:02<00:11, 38.04it/s]
+Loading weights:  28%|##8       | 167/590 [00:03<00:12, 34.54it/s]
+Loading weights:  29%|##9       | 172/590 [00:03<00:12, 32.85it/s]
+Loading weights:  30%|###       | 177/590 [00:03<00:13, 30.77it/s]
+Loading weights:  31%|###       | 181/590 [00:03<00:14, 28.87it/s]
+Loading weights:  32%|###1      | 188/590 [00:03<00:13, 29.95it/s]
+Loading weights:  33%|###2      | 192/590 [00:03<00:13, 28.76it/s]
+Loading weights:  33%|###3      | 197/590 [00:04<00:14, 28.00it/s]
+Loading weights:  34%|###3      | 200/590 [00:04<00:21, 17.94it/s]
+Loading weights:  34%|###4      | 203/590 [00:04<00:21, 17.70it/s]
+Loading weights:  36%|###6      | 214/590 [00:04<00:11, 31.53it/s]
+Loading weights:  37%|###7      | 219/590 [00:05<00:12, 28.68it/s]
+Loading weights:  38%|###7      | 223/590 [00:05<00:14, 25.72it/s]
+Loading weights:  40%|####      | 238/590 [00:05<00:10, 34.21it/s]
+Loading weights:  41%|####1     | 244/590 [00:05<00:10, 32.74it/s]
+Loading weights:  44%|####4     | 260/590 [00:05<00:07, 44.73it/s]
+Loading weights:  45%|####5     | 267/590 [00:06<00:09, 34.38it/s]
+Loading weights:  46%|####6     | 274/590 [00:06<00:08, 38.90it/s]
+Loading weights:  47%|####7     | 279/590 [00:06<00:09, 33.71it/s]
+Loading weights:  48%|####7     | 283/590 [00:07<00:12, 25.23it/s]
+Loading weights:  49%|####8     | 287/590 [00:07<00:12, 24.64it/s]
+Loading weights:  50%|#####     | 295/590 [00:07<00:09, 31.49it/s]
+Loading weights:  51%|#####     | 299/590 [00:07<00:09, 30.71it/s]
+Loading weights:  55%|#####5    | 325/590 [00:07<00:04, 53.29it/s]
+Loading weights:  57%|#####6    | 334/590 [00:07<00:04, 58.31it/s]
+Loading weights:  81%|########1 | 479/590 [00:08<00:00, 316.20it/s]
+Loading weights: 100%|##########| 590/590 [00:08<00:00, 72.48it/s] 
+[{"metric": "clip_target", "A": 12.026398849487304, "s": 2.872375580144781, "B": 16.745215034484865, "delta": 4.718816184997561, "ratio": 1.642827009676677, "criterion_2s": false, "tolerance": 1, "practical": true}, {"metric": "clip_subject", "A": 25.160651779174806, "s": 1.8729354451242914, "B": 25.620873260498048, "delta": 0.4602214813232415, "ratio": 0.24572202022301967, "criterion_2s": false, "tolerance": 1, "practical": false}, {"metric": "edge", "A": 0.03746430549764473, "s": 0.0024792014335629237, "B": 0.044315411681256286, "delta": 0.006851106183611559, "ratio": 2.763432648457959, "criterion_2s": true, "tolerance": 0.003746430549764473, "practical": true}, {"metric": "contrast", "A": 0.18082711710916066, "s": 0.0056605807701946105, "B": 0.1734965576595122, "delta": -0.007330559449648472, "ratio": 1.2950189648820165, "criterion_2s": false, "tolerance": 0.018082711710916067, "practical": false}]

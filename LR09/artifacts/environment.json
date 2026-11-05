@@ -1,0 +1,14 @@
+{
+  "python": "3.11.17 (main, Oct  3 2026, 01:03:09) [MSC v.1944 64 bit (AMD64)]",
+  "torch": "2.11.0+cpu",
+  "transformers": "5.21.0",
+  "diffusers": "0.40.0",
+  "numpy": "2.4.6",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "device": "cpu",
+  "dtype": "float32",
+  "threads": 4,
+  "sd_revision": "b261bac6fd2cf515557d5d0707481eafa0485ec2",
+  "sd_weights": "fp16 checkpoint cast to float32",
+  "clip_revision": "32bd64288804d66eefd0ccbe215aa642df71cc41"
+}

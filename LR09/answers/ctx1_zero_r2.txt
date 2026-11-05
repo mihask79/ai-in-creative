@@ -1,0 +1,65 @@
+[
+  {
+    "subject": "luminous articulated mechanical hand",
+    "setting": "on a robotics festival poster",
+    "style": "flat vector illustration",
+    "lighting": "glowing blue and amber light",
+    "palette": [
+      "blue",
+      "amber"
+    ],
+    "composition": "centered",
+    "avoid": [
+      "people",
+      "text"
+    ]
+  },
+  {
+    "subject": "technical industrial robot manipulator",
+    "setting": "on an industrial competition poster with empty negative space",
+    "style": "industrial illustration",
+    "lighting": "cold white light",
+    "palette": [
+      "gray",
+      "white"
+    ],
+    "composition": "negative space",
+    "avoid": []
+  },
+  {
+    "subject": "cute little desk robot",
+    "setting": "on a desk inside a school club",
+    "style": "3D render",
+    "lighting": "warm lamp light",
+    "palette": [
+      "orange",
+      "white"
+    ],
+    "composition": "centered",
+    "avoid": []
+  },
+  {
+    "subject": "mechanical arm grasping luminous ball",
+    "setting": "against a plain dark background",
+    "style": "digital illustration",
+    "lighting": "luminous sphere glow",
+    "palette": [
+      "black",
+      "blue"
+    ],
+    "composition": "close-up",
+    "avoid": []
+  },
+  {
+    "subject": "automated robot loader among racks",
+    "setting": "inside a warehouse with rows of shelves",
+    "style": "isometric illustration",
+    "lighting": "soft overhead light",
+    "palette": [
+      "gray",
+      "orange"
+    ],
+    "composition": "isometric",
+    "avoid": []
+  }
+]
