@@ -1,0 +1,359 @@
+{
+  "_id": "652a50cc2ecb5062d69ad48e",
+  "id": "SimianLuo/LCM_Dreamshaper_v7",
+  "private": false,
+  "pipeline_tag": "text-to-image",
+  "library_name": "diffusers",
+  "tags": [
+    "diffusers",
+    "onnx",
+    "safetensors",
+    "text-to-image",
+    "en",
+    "arxiv:2310.04378",
+    "license:mit",
+    "diffusers:LatentConsistencyModelPipeline",
+    "region:us"
+  ],
+  "downloads": 153841,
+  "likes": 418,
+  "modelId": "SimianLuo/LCM_Dreamshaper_v7",
+  "author": "SimianLuo",
+  "sha": "a85df6a8bd976cdd08b4fd8f3b73f229c9e54df5",
+  "lastModified": "2024-03-05T08:32:22.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {
+    "diffusers": {
+      "_class_name": "LatentConsistencyModelPipeline"
+    }
+  },
+  "cardData": {
+    "license": "mit",
+    "language": [
+      "en"
+    ],
+    "pipeline_tag": "text-to-image",
+    "tags": [
+      "text-to-image"
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "fab060b15d0097da52ca66091aaa7d0a8d2d44e0",
+      "size": 1566
+    },
+    {
+      "rfilename": "LCM_Dreamshaper_v7_4k.safetensors",
+      "blobId": "97736efdb1dd128f7dc624db72247024526c4bb1",
+      "size": 3438495296,
+      "lfs": {
+        "sha256": "84feab3a32f1d36108b762b25dad483ca9e37f719b23e0cfd0fdc4ad3fd5409b",
+        "size": 3438495296,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "e752797979ab345ee8ee491974628616d74b3e9e",
+      "size": 3504
+    },
+    {
+      "rfilename": "feature_extractor/preprocessor_config.json",
+      "blobId": "0d9d33b883843d1b370da781f3943051067e1b2c",
+      "size": 518
+    },
+    {
+      "rfilename": "inference.py",
+      "blobId": "fb656f2aeb439b40db4a0748f9b4c39fb3ab9648",
+      "size": 2194
+    },
+    {
+      "rfilename": "lcm_pipeline.py",
+      "blobId": "cbf4bb1f68cd7d0abab740f326a05169a51036a0",
+      "size": 11071
+    },
+    {
+      "rfilename": "lcm_scheduler.py",
+      "blobId": "1764beebfc23b6597190b643d7d751e3c69be2c3",
+      "size": 22267
+    },
+    {
+      "rfilename": "model_index.json",
+      "blobId": "9ba2f4ade074e387800e8bb3bcf99d2f5c6eb18f",
+      "size": 588
+    },
+    {
+      "rfilename": "safety_checker/config.json",
+      "blobId": "3b01fe56facd4f328bcbfc0be648e993f8e7e522",
+      "size": 726
+    },
+    {
+      "rfilename": "safety_checker/model.safetensors",
+      "blobId": "3664190c342ff99f7f7ab5bda9648e375ef361e0",
+      "size": 1215979664,
+      "lfs": {
+        "sha256": "fb351a5ded815c3ff744968ad9c6b218d071b9d313d04f35e813b84b4c0ffde8",
+        "size": 1215979664,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "scheduler/scheduler_config.json",
+      "blobId": "051647709698c2ca7515008834d13ccc7d864d7a",
+      "size": 539
+    },
+    {
+      "rfilename": "speed_fid.png",
+      "blobId": "651a83b4aadbfdd5ee060d6d833456a8c0d126cd",
+      "size": 56941
+    },
+    {
+      "rfilename": "teaser.png",
+      "blobId": "2cb6e1a1a4261d44172604227c84f5d49a6e5be7",
+      "size": 3957868,
+      "lfs": {
+        "sha256": "0bed40424a7b713d0119eb1f6488c4b6c0b6bb43593aadaf69c6acca6d75f4f5",
+        "size": 3957868,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "text_encoder/config.json",
+      "blobId": "d6206aa793fe9d4f02ff659a9ae0c53c6fa0148c",
+      "size": 610
+    },
+    {
+      "rfilename": "text_encoder/model.onnx",
+      "blobId": "846156d1013e0236cde255771fb0c7ca753559ba",
+      "size": 492588002,
+      "lfs": {
+        "sha256": "767d3fad6f9d5c0067f420f7227cb2b9816b6237216d35dcad006bcad9a1f65c",
+        "size": 492588002,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "text_encoder/model.safetensors",
+      "blobId": "81d2f61801b8642ea75b477cc46c53af9ac1a60b",
+      "size": 492265168,
+      "lfs": {
+        "sha256": "66262104f5099c84ad0e6ec156acae57b2292caebd4d7b8699327fa745145b76",
+        "size": 492265168,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "tokenizer/merges.txt",
+      "blobId": "76e821f1b6f0a9709293c3b6b51ed90980b3166b",
+      "size": 524619
+    },
+    {
+      "rfilename": "tokenizer/special_tokens_map.json",
+      "blobId": "d073e26c77c9d2dcb62c109b4488565af35fb5bb",
+      "size": 133
+    },
+    {
+      "rfilename": "tokenizer/tokenizer_config.json",
+      "blobId": "ea4f9b67199070656e4324611f5dd9dd936c92e9",
+      "size": 765
+    },
+    {
+      "rfilename": "tokenizer/vocab.json",
+      "blobId": "469be27c5c010538f845f518c4f5e8574c78f7c8",
+      "size": 1059962
+    },
+    {
+      "rfilename": "unet/config.json",
+      "blobId": "f7bddbd01fc84c298b8268e8a417e2597969145f",
+      "size": 1734
+    },
+    {
+      "rfilename": "unet/diffusion_pytorch_model.safetensors",
+      "blobId": "2e6ca4c8fa76de3101336a4033d08879e16ff8cc",
+      "size": 3438495328,
+      "lfs": {
+        "sha256": "7be468469c513f8614a73423aa009581295fbd8c903703450632b2275c0145a9",
+        "size": 3438495328,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "unet/model.onnx",
+      "blobId": "9ce5c806d9173343c8078bbbc153675c18d629df",
+      "size": 1951153,
+      "lfs": {
+        "sha256": "01c5869bc7cbf3fef1ec4a40415b1798860bb4bff4798bbef3c53e2f681471dd",
+        "size": 1951153,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "unet/model.onnx_data",
+      "blobId": "af078f69948b4ac5d937dc28a8e85a56304f8cac",
+      "size": 3438411520,
+      "lfs": {
+        "sha256": "ef99ccc336de0e79f247fcb3d1398b3f3d1a02796916b88a351d7a83f570a31a",
+        "size": 3438411520,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "vae/config.json",
+      "blobId": "b06f3f4a908938c7733e205c486a15eb0eaf4553",
+      "size": 651
+    },
+    {
+      "rfilename": "vae/diffusion_pytorch_model.safetensors",
+      "blobId": "2f37ed293f52fbd0350dd1872c35ffe33e3cf3f4",
+      "size": 334643268,
+      "lfs": {
+        "sha256": "6bb865b3478d73053007b8a76f114010e26f1a1d2ea02dc0261464caa4289c2d",
+        "size": 334643268,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "vae_decoder/config.json",
+      "blobId": "b06f3f4a908938c7733e205c486a15eb0eaf4553",
+      "size": 651
+    },
+    {
+      "rfilename": "vae_decoder/model.onnx",
+      "blobId": "44253ff986ed12cc7a14c59169189dce8097f4b9",
+      "size": 198093688,
+      "lfs": {
+        "sha256": "0ea3df9f76ff9de5cea29106f246bf9b71297d418b013404f91dae5a0ddba98e",
+        "size": 198093688,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "vae_encoder/config.json",
+      "blobId": "b06f3f4a908938c7733e205c486a15eb0eaf4553",
+      "size": 651
+    },
+    {
+      "rfilename": "vae_encoder/model.onnx",
+      "blobId": "4f94784cf75cc8277259a0dcc408338e7457f787",
+      "size": 136775724,
+      "lfs": {
+        "sha256": "f90150f8c77f4d7087939b1cbb74cc0fbcc2997b02559e750776cec0e210be52",
+        "size": 136775724,
+        "pointerSize": 134
+      }
+    }
+  ],
+  "spaces": [
+    "radames/Real-Time-Latent-Consistency-Model",
+    "SimianLuo/Latent_Consistency_Model",
+    "TIGER-Lab/GenAI-Arena",
+    "kadirnar/Video-Diffusion-WebUI",
+    "radames/Real-Time-Latent-Consistency-Model-Text-To-Image",
+    "radames/Real-Time-SD-Turbo",
+    "radames/real-time-pix2pix-turbo",
+    "TencentARC/ColorFlow",
+    "sled-umich/InfEdit",
+    "jeasinema/UltraEdit-SD3",
+    "latent-consistency/Real-Time-LCM-ControlNet-Lora-SD1.5",
+    "prs-eth/rollingdepth",
+    "leptonai/tryemoji",
+    "Komorebizyd/DrawApp",
+    "rupeshs/fastsdcpu",
+    "fal/realtime-stable-diffusion-local",
+    "LTT/DiMeR",
+    "latent-consistency/Real-Time-LCM-Text-to-Image-Lora-SD1.5",
+    "theSure/Omnieraser",
+    "multimodalart/Cosmos-Predict2-2B",
+    "LTT/Kiss3DGen",
+    "aifartist/sdzoom-Latent-Consistency-Model",
+    "fffiloni/Cobra",
+    "Jinl/ZePo",
+    "ali-vilab/IDEA-Bench-Arena",
+    "ehristoforu/Rensor",
+    "majedk01/Text2Image-IMAGINE",
+    "michaelj/testlcm",
+    "ruslanmv/GenerativeAI",
+    "JunhaoZhuang/Cobra",
+    "Omnibus/top-20-flood",
+    "michaelj/FastAPI_lcm_docker",
+    "multimodalart/Real-Time-Latent-SDXL-Lightning",
+    "Omnibus/top-20-img-img-tint",
+    "douglasgoodwin/Real-Time-SD-Turbo",
+    "clone3/FastGUI",
+    "APGASU/RefEdit-SD3",
+    "AlekseyCalvin/Deforum_Soonr",
+    "senmaonk/InterLCM",
+    "PeepDaSlan9/SimianLuo-LCM_Dreamshaper_v7",
+    "OmParkashPandeY/GenerateImageFromTextProV1-A",
+    "OmParkashPandeY/GenerateImageFromTextV6",
+    "Omnibus/Mixtral-RPG-image",
+    "johann22/chat-diffusion",
+    "johann22/mixtral-diffusion",
+    "Omnibus/top-20",
+    "Omnibus/top-20-img-img-basic",
+    "Dagfinn1962/DrawApp",
+    "Omnibus/meme_diffusion",
+    "Festrcze/Real-Time-SD-Turbooooooo",
+    "KienPongPoh/pareidolia-but-cute",
+    "kunalrana123/Dream_Weaver_AI",
+    "tejani/Another",
+    "tejani/testlcm2",
+    "FlowChef/RefEdit-SD3",
+    "farhaan-ali/aurora-ai",
+    "HedronCreeper/image-pro",
+    "zenotaiz/advanced-cpu-image-gen-v2",
+    "gsstec/sci-image",
+    "MicroCore-Labs/MicroCore-Studio-advanced-cpu-image-gen-v2",
+    "yared21ab/gradio",
+    "CyberRohith/Fast_Image_Generator",
+    "ZedrixTNDK/ZGenerator",
+    "lisanderlee/Real-Time-Latent-Consistency-Model",
+    "mohan32189/Fast_Stable_diffusion_CPU",
+    "FreddieSpaghetti/SimianLuo-LCM_Dreamshaper_v7",
+    "imjunaidafzal/Real-Time-Latent-Consistency-Model",
+    "jrgriffiniii/Real-Time-Latent-Consistency-Model",
+    "Fr0NiX/SimianLuo-LCM_Dreamshaper_v7",
+    "AIADC/Real-Time-Latent-Consistency-Model",
+    "totemko/Real-Time-Latent-Consistency-Model",
+    "patrickhul/Real-Time-Latent-Consistency-Model",
+    "kubilaykilinc/Real-Time-Latent-Consistency-Model",
+    "tsi-org/realtime-stable-diffusion-local",
+    "tsi-org/Real-Time-Latent-Consistency-Model",
+    "edwrow/Real-Time-Latent-Consistency-Model",
+    "michaelj/FastAPI_img2img",
+    "JEGADEESH/SimianLuo-LCM_Dreamshaper_v7",
+    "sergeicu/Real-Time-Latent-Consistency-Model",
+    "mehdinhous/Real-Time-Latent-Consistency-Model",
+    "JonSold/Real-Time-Latent-Consistency-Model",
+    "alkarimj/SimianLuo-LCM_Dreamshaper_v7",
+    "vloikas/Mycelium",
+    "takahirox/Fast_Img2Img",
+    "HusseinHE/Magic",
+    "jensinjames/Real-Time-SD-Turbo",
+    "fewvv11/tryemoji",
+    "Gh6st66/SimianLuo-LCM_Dreamshaper_v7",
+    "hillman2000hk/Real-Time-Latent-Consistency-Model",
+    "OmParkashPandeY/GenerateImageFromTextV5",
+    "vloikas/NEW-Mycelium",
+    "Bool233/tryemoji",
+    "TogetherAI/Make_EmoAI_Real",
+    "thobuiq/GenerateImageFromTextV5",
+    "hady20100/Real-Time-Latent-Consistency-Model",
+    "garrettscott/Real-Time-Latent-Consistency-Model",
+    "johann22/chat-diffusion-describe",
+    "LennyHood/SimianLuo-LCM_Dreamshaper_v7",
+    "taoki/tiny-ja-trans-sd",
+    "KVISOF/mineAI"
+  ],
+  "createdAt": "2023-10-14T08:26:52.000Z",
+  "safetensors": {
+    "parameters": {
+      "F32": 859602884
+    },
+    "total": 859602884
+  },
+  "usedStorage": 17459762839
+}

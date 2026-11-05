@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-05T08:25:12.278430+00:00",
+  "purpose": "A timing after downloads ended; B already generated after downloads ended",
+  "checks": [
+    {
+      "seed": 101,
+      "seconds": 76.09654309999314,
+      "exact_pixel_match": true
+    },
+    {
+      "seed": 102,
+      "seconds": 104.42040900001302,
+      "exact_pixel_match": true
+    },
+    {
+      "seed": 103,
+      "seconds": 112.14808089999133,
+      "exact_pixel_match": true
+    },
+    {
+      "seed": 104,
+      "seconds": 106.92678940002224,
+      "exact_pixel_match": true
+    },
+    {
+      "seed": 105,
+      "seconds": 98.24466570001096,
+      "exact_pixel_match": true
+    }
+  ]
+}

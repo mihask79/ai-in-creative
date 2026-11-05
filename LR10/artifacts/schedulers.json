@@ -1,0 +1,63 @@
+{
+  "turbo": {
+    "name": "EulerDiscreteScheduler",
+    "config": {
+      "num_train_timesteps": 1000,
+      "beta_start": 0.00085,
+      "beta_end": 0.012,
+      "beta_schedule": "scaled_linear",
+      "trained_betas": null,
+      "prediction_type": "epsilon",
+      "interpolation_type": "linear",
+      "use_karras_sigmas": false,
+      "use_exponential_sigmas": false,
+      "use_beta_sigmas": false,
+      "sigma_min": null,
+      "sigma_max": null,
+      "timestep_spacing": "trailing",
+      "timestep_type": "discrete",
+      "steps_offset": 1,
+      "rescale_betas_zero_snr": false,
+      "final_sigmas_type": "zero",
+      "_use_default_values": [
+        "rescale_betas_zero_snr",
+        "use_exponential_sigmas",
+        "final_sigmas_type",
+        "use_beta_sigmas"
+      ],
+      "_class_name": "EulerDiscreteScheduler",
+      "_diffusers_version": "0.24.0.dev0",
+      "clip_sample": false,
+      "sample_max_value": 1.0,
+      "set_alpha_to_one": false,
+      "skip_prk_steps": true
+    }
+  },
+  "lcm": {
+    "name": "LCMScheduler",
+    "config": {
+      "num_train_timesteps": 1000,
+      "beta_start": 0.00085,
+      "beta_end": 0.012,
+      "beta_schedule": "scaled_linear",
+      "trained_betas": null,
+      "original_inference_steps": 50,
+      "clip_sample": false,
+      "clip_sample_range": 1.0,
+      "set_alpha_to_one": true,
+      "steps_offset": 1,
+      "prediction_type": "epsilon",
+      "thresholding": false,
+      "dynamic_thresholding_ratio": 0.995,
+      "sample_max_value": 1.0,
+      "timestep_spacing": "leading",
+      "timestep_scaling": 10.0,
+      "rescale_betas_zero_snr": false,
+      "_use_default_values": [
+        "timestep_scaling"
+      ],
+      "_class_name": "LCMScheduler",
+      "_diffusers_version": "0.22.0.dev0"
+    }
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "date": "2026-11-05T08:11:37.453575+00:00",
+  "reason": "Background model download overlapped initial Turbo measurements",
+  "decision": "After LCM and CLIP finish, repeat Turbo seeds 101-105 without downloads, verify exact pixels; use repeated A times and original B times. Preserve initial measurements."
+}

@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-05T07:47:07.093149+00:00",
+  "variant": 1,
+  "prompt": "editorial poster concept for a robotics festival, glowing mechanical arm silhouette, deep blue and amber palette, clean composition, no text, no logo, no people",
+  "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105
+  ],
+  "hypotheses": [
+    "H1: LCM clip_brief exceeds Turbo by >2s and >1 point",
+    "H2: LCM/Turbo seconds >=1.5",
+    "H3: abs(delta clip_text)<=1",
+    "H4: edge and contrast differ <=10%",
+    "H5: LCM chosen in >=3 blind pairs"
+  ],
+  "tolerances": {
+    "clip_brief": 1,
+    "clip_text": 1,
+    "edge": 0.1,
+    "contrast": 0.1,
+    "seconds_ratio": 1.5
+  },
+  "note": "Hypotheses replicate the assignment; its demonstration results were seen before this independent run."
+}

@@ -1,0 +1,67 @@
+[
+  {
+    "file": "README.md",
+    "sha256": "b78632344a635a0e9a5808138959db83acaaf1395fb2e06d6664340cb77779e2",
+    "published": null
+  },
+  {
+    "file": "model_index.json",
+    "sha256": "2aeb4bb750106785be3484592f1572ff40b0b5229b4db58bfff0a3bed5ae9bc8",
+    "published": null
+  },
+  {
+    "file": "scheduler/scheduler_config.json",
+    "sha256": "53b92058338ac5bee0713c90078f5ae113fe4372ee4d0b728dc5ca6b02f10482",
+    "published": null
+  },
+  {
+    "file": "text_encoder/config.json",
+    "sha256": "52ecba4b372628a36c2f81ebb44168c4684c916e8379ecf7165d61746c326794",
+    "published": null
+  },
+  {
+    "file": "text_encoder/model.safetensors",
+    "sha256": "66262104f5099c84ad0e6ec156acae57b2292caebd4d7b8699327fa745145b76",
+    "published": "66262104f5099c84ad0e6ec156acae57b2292caebd4d7b8699327fa745145b76"
+  },
+  {
+    "file": "tokenizer/merges.txt",
+    "sha256": "9fd691f7c8039210e0fced15865466c65820d09b63988b0174bfe25de299051a",
+    "published": null
+  },
+  {
+    "file": "tokenizer/special_tokens_map.json",
+    "sha256": "92e1e31d71a7f63cd75b4dfa1469377bd2cd6b8292cf70b3ff5b7082b0edc1c9",
+    "published": null
+  },
+  {
+    "file": "tokenizer/tokenizer_config.json",
+    "sha256": "47c69084af647bc277b858faaa9871175a95eb4d36cd98a6d04039305613ceff",
+    "published": null
+  },
+  {
+    "file": "tokenizer/vocab.json",
+    "sha256": "e089ad92ba36837a0d31433e555c8f45fe601ab5c221d4f607ded32d9f7a4349",
+    "published": null
+  },
+  {
+    "file": "unet/config.json",
+    "sha256": "49af23f70a2c86813bf1840421207a5269f27b0cd00f26585957e18595cfb816",
+    "published": null
+  },
+  {
+    "file": "unet/diffusion_pytorch_model.safetensors",
+    "sha256": "7be468469c513f8614a73423aa009581295fbd8c903703450632b2275c0145a9",
+    "published": "7be468469c513f8614a73423aa009581295fbd8c903703450632b2275c0145a9"
+  },
+  {
+    "file": "vae/config.json",
+    "sha256": "227351a7b39cccf60b28d965af26cc0204a80a84a59f367df57b9ad5bdd27c59",
+    "published": null
+  },
+  {
+    "file": "vae/diffusion_pytorch_model.safetensors",
+    "sha256": "6bb865b3478d73053007b8a76f114010e26f1a1d2ea02dc0261464caa4289c2d",
+    "published": "6bb865b3478d73053007b8a76f114010e26f1a1d2ea02dc0261464caa4289c2d"
+  }
+]
