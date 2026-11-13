@@ -1,0 +1,24 @@
+START A seed=101 2026-11-13T09:37:27.683365+03:00
+C:\DONSTU\ai-in-creative-industries\LR11\lab11_lib.py:99: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:821.)
+  hist["d_real"].append(float(torch.sigmoid(dr).mean()));
+DONE A seed=101 {'nn_psnr': 19.723342895507812, 'coverage': 0.7421875, 'diversity': 0.9417818188667297} seconds=79.82
+START B seed=101 2026-11-13T09:38:48.281506+03:00
+DONE B seed=101 {'nn_psnr': 20.44610595703125, 'coverage': 0.84765625, 'diversity': 0.8867948651313782} seconds=76.14
+START A seed=102 2026-11-13T09:40:05.544694+03:00
+DONE A seed=102 {'nn_psnr': 20.230560302734375, 'coverage': 0.9287109375, 'diversity': 0.9203148484230042} seconds=95.93
+START B seed=102 2026-11-13T09:41:41.747999+03:00
+DONE B seed=102 {'nn_psnr': 19.812047958374023, 'coverage': 0.66796875, 'diversity': 0.9329699873924255} seconds=81.68
+START A seed=103 2026-11-13T09:43:03.740474+03:00
+DONE A seed=103 {'nn_psnr': 21.33870506286621, 'coverage': 0.9873046875, 'diversity': 0.8864697813987732} seconds=76.93
+START B seed=103 2026-11-13T09:44:21.066402+03:00
+DONE B seed=103 {'nn_psnr': 19.17599105834961, 'coverage': 0.43359375, 'diversity': 0.9767574667930603} seconds=73.86
+START A seed=104 2026-11-13T09:45:35.212465+03:00
+DONE A seed=104 {'nn_psnr': 20.90733528137207, 'coverage': 0.943359375, 'diversity': 0.8612295985221863} seconds=74.12
+START B seed=104 2026-11-13T09:46:49.617067+03:00
+DONE B seed=104 {'nn_psnr': 19.176959991455078, 'coverage': 0.3486328125, 'diversity': 0.9611618518829346} seconds=71.59
+START A seed=105 2026-11-13T09:48:01.509470+03:00
+DONE A seed=105 {'nn_psnr': 19.260517120361328, 'coverage': 0.3134765625, 'diversity': 0.9206045269966125} seconds=80.86
+START B seed=105 2026-11-13T09:49:22.663724+03:00
+DONE B seed=105 {'nn_psnr': 18.505657196044922, 'coverage': 0.033203125, 'diversity': 0.978520393371582} seconds=98.51
+[{"metric": "nn_psnr", "A": 20.29209213256836, "s": 0.8463645232058953, "B": 19.423352432250976, "delta": -0.8687397003173842, "ratio": 1.0264368088429974, "over_2s": false, "tolerance": 0.5, "practical": true}, {"metric": "coverage", "A": 0.7830078125, "s": 0.2787494977595847, "B": 0.4662109375, "delta": -0.316796875, "ratio": 1.1364930790771517, "over_2s": false, "tolerance": 0.1, "practical": true}, {"metric": "diversity", "A": 0.9060801148414612, "s": 0.0319543887859596, "B": 0.9472409129142761, "delta": 0.04116079807281492, "ratio": 1.2881109492822003, "over_2s": false, "tolerance": 0.05, "practical": false}, {"metric": "seconds", "A": 81.52996598000009, "s": 8.467561449297788, "B": 80.35447793999992, "delta": -1.175488040000161, "ratio": 0.1388224989022836, "over_2s": false, "tolerance": null, "practical": null}]

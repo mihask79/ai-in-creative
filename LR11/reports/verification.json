@@ -1,0 +1,97 @@
+{
+  "status": "PASS",
+  "models_checked": 10,
+  "tolerance": 0.0002,
+  "checks": [
+    {
+      "mode": "A",
+      "seed": 101,
+      "metrics": {
+        "nn_psnr": 19.723342895507812,
+        "coverage": 0.7421875,
+        "diversity": 0.9417818188667297
+      }
+    },
+    {
+      "mode": "B",
+      "seed": 101,
+      "metrics": {
+        "nn_psnr": 20.44610595703125,
+        "coverage": 0.84765625,
+        "diversity": 0.8867948651313782
+      }
+    },
+    {
+      "mode": "A",
+      "seed": 102,
+      "metrics": {
+        "nn_psnr": 20.230560302734375,
+        "coverage": 0.9287109375,
+        "diversity": 0.9203148484230042
+      }
+    },
+    {
+      "mode": "B",
+      "seed": 102,
+      "metrics": {
+        "nn_psnr": 19.812047958374023,
+        "coverage": 0.66796875,
+        "diversity": 0.9329699873924255
+      }
+    },
+    {
+      "mode": "A",
+      "seed": 103,
+      "metrics": {
+        "nn_psnr": 21.33870506286621,
+        "coverage": 0.9873046875,
+        "diversity": 0.8864697813987732
+      }
+    },
+    {
+      "mode": "B",
+      "seed": 103,
+      "metrics": {
+        "nn_psnr": 19.17599105834961,
+        "coverage": 0.43359375,
+        "diversity": 0.9767574667930603
+      }
+    },
+    {
+      "mode": "A",
+      "seed": 104,
+      "metrics": {
+        "nn_psnr": 20.90733528137207,
+        "coverage": 0.943359375,
+        "diversity": 0.8612295985221863
+      }
+    },
+    {
+      "mode": "B",
+      "seed": 104,
+      "metrics": {
+        "nn_psnr": 19.176959991455078,
+        "coverage": 0.3486328125,
+        "diversity": 0.9611618518829346
+      }
+    },
+    {
+      "mode": "A",
+      "seed": 105,
+      "metrics": {
+        "nn_psnr": 19.260517120361328,
+        "coverage": 0.3134765625,
+        "diversity": 0.9206045269966125
+      }
+    },
+    {
+      "mode": "B",
+      "seed": 105,
+      "metrics": {
+        "nn_psnr": 18.505657196044922,
+        "coverage": 0.033203125,
+        "diversity": 0.978520393371582
+      }
+    }
+  ]
+}
