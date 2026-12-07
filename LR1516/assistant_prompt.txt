@@ -1,0 +1,9 @@
+Ты помощник дизайнера. Составь шесть JSON-объектов для SD Turbo, по одному на тему и в исходном порядке. Без поиска и ссылок. Бриф: editorial poster concept for a robotics festival, glowing mechanical arm silhouette, deep blue and amber palette, clean composition, no text, no logo, no people
+Темы:
+1. industrial robotic arms on an assembly line
+2. a walking legged robot
+3. an underwater exploration drone
+4. a robot rover on the surface of Mars
+5. a robotic arm sorting parcels
+6. two small soccer robots competing
+Ровно семь полей на английском: subject (3–12 слов), setting (2–12 слов), lighting (1–6 слов), style из ('flat vector illustration', 'industrial illustration', '3D render', 'watercolor', 'photography', 'minimalism', 'isometric illustration', 'digital illustration'), composition из ('centered', 'negative space', 'close-up', 'isometric', 'symmetrical', 'wide shot'), palette (1–3 цвета из ['black', 'white', 'gray', 'red', 'orange', 'yellow', 'green', 'blue', 'cyan', 'purple', 'pink', 'amber']), avoid (people, text, logo, watermark, blur, только фактические запреты). Передай тему и светящийся силуэт механической руки на каждой афише. Верни один JSON-массив.

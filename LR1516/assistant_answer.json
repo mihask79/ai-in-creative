@@ -1,0 +1,56 @@
+[
+  {
+    "subject": "glowing mechanical arm silhouettes on a robotics assembly line",
+    "setting": "deep blue factory floor with clean geometric stations",
+    "style": "industrial illustration",
+    "lighting": "warm amber rim light",
+    "palette": ["blue", "amber"],
+    "composition": "negative space",
+    "avoid": ["text", "logo", "people"]
+  },
+  {
+    "subject": "walking legged robot with a glowing mechanical arm silhouette",
+    "setting": "deep blue testing ground with a simple horizon",
+    "style": "industrial illustration",
+    "lighting": "warm amber rim light",
+    "palette": ["blue", "amber"],
+    "composition": "negative space",
+    "avoid": ["text", "logo", "people"]
+  },
+  {
+    "subject": "underwater exploration drone with a glowing mechanical arm silhouette",
+    "setting": "deep blue open water above a sparse seabed",
+    "style": "industrial illustration",
+    "lighting": "warm amber rim light",
+    "palette": ["blue", "amber"],
+    "composition": "negative space",
+    "avoid": ["text", "logo", "people"]
+  },
+  {
+    "subject": "Mars rover with a glowing mechanical arm silhouette",
+    "setting": "quiet rocky Martian plain beneath a deep blue sky",
+    "style": "industrial illustration",
+    "lighting": "warm amber rim light",
+    "palette": ["blue", "amber"],
+    "composition": "negative space",
+    "avoid": ["text", "logo", "people"]
+  },
+  {
+    "subject": "glowing mechanical arm silhouette sorting parcels",
+    "setting": "deep blue mailroom with a single conveyor belt",
+    "style": "industrial illustration",
+    "lighting": "warm amber rim light",
+    "palette": ["blue", "amber"],
+    "composition": "negative space",
+    "avoid": ["text", "logo", "people"]
+  },
+  {
+    "subject": "two soccer robots with glowing mechanical arm silhouettes",
+    "setting": "deep blue arena with a soccer ball between robots",
+    "style": "industrial illustration",
+    "lighting": "warm amber rim light",
+    "palette": ["blue", "amber"],
+    "composition": "negative space",
+    "avoid": ["text", "logo", "people"]
+  }
+]

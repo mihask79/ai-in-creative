@@ -1,0 +1,25 @@
+The cache for model files in Transformers v4.22.0 has been updated. Migrating your old cache. This is a one-time only operation. You can interrupt this and resume the migration later on by calling `transformers.utils.move_cache()`.
+
+0it [00:00, ?it/s]
+0it [00:00, ?it/s]
+
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]
+Loading pipeline components...:  20%|██        | 1/5 [00:02<00:11,  2.92s/it]
+Loading pipeline components...:  40%|████      | 2/5 [00:22<00:37, 12.66s/it]
+Loading pipeline components...:  60%|██████    | 3/5 [00:24<00:15,  7.71s/it]
+Loading pipeline components...:  80%|████████  | 4/5 [00:24<00:04,  4.82s/it]
+Loading pipeline components...: 100%|██████████| 5/5 [00:24<00:00,  3.14s/it]
+Loading pipeline components...: 100%|██████████| 5/5 [00:24<00:00,  4.95s/it]
+You have disabled the safety checker for <class 'diffusers.pipelines.stable_diffusion.pipeline_stable_diffusion.StableDiffusionPipeline'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+A1 generation 46.63
+A2 generation 36.91
+A3 generation 34.94
+A4 generation 38.07
+A5 generation 43.43
+A6 generation 47.8
+B1 generation 43.74
+B2 generation 49.15
+B3 generation 39.51
+B4 generation 34.5
+B5 generation 37.94
+B6 generation 42.07
