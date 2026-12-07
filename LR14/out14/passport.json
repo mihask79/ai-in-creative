@@ -1,0 +1,782 @@
+{
+  "variant": 1,
+  "started_at": "2026-12-07T15:58:57.604888+03:00",
+  "finished_at": "2026-12-07T15:59:53.725450+03:00",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "cpu": "Intel64 Family 6 Model 158 Stepping 13, GenuineIntel",
+  "python": "3.11.17",
+  "torch": "2.4.1+cpu",
+  "torchvision": "0.19.1+cpu",
+  "numpy": "1.26.4",
+  "pillow": "13.0.0",
+  "device": "cpu",
+  "threads": 4,
+  "deterministic": true,
+  "weights": "VGG19_Weights.IMAGENET1K_V1",
+  "weights_url": "https://download.pytorch.org/models/vgg19-dcbb9e9d.pth",
+  "weights_sha256": "dcbb9e9dad569fff7a846263a77324fc34978fea2bfb039c012d710e1776ae44",
+  "input_sha256": {
+    "content_c1.png": "5a97bb00a00adaf1920e051d99e46a2bb366c811466814d96d17c5448109a7eb",
+    "style_hokusai.jpg": "f615e079c64a69bcb50bd6c832c9d5d35359077c216ed90bf5806ef28df01c0c"
+  },
+  "content_origin": {
+    "mode": "A",
+    "seed": 101,
+    "steps": 1,
+    "guidance": 0.0,
+    "size": 512,
+    "seconds": 71.38958559997263,
+    "edge": 0.04166577856571877,
+    "contrast": 0.17832623238854603,
+    "sha256": "5a97bb00a00adaf1920e051d99e46a2bb366c811466814d96d17c5448109a7eb",
+    "path": "artifacts/A_101/result.png",
+    "started_at": "2026-10-27T15:53:59.937862+03:00",
+    "finished_at": "2026-10-27T15:55:12.416219+03:00",
+    "cfg_active": false,
+    "platform": "Windows-10-10.0.26300-SP0",
+    "python": "3.11.17",
+    "cpu": "Intel64 Family 6 Model 158 Stepping 13, GenuineIntel",
+    "device": "cpu",
+    "dtype": "float32",
+    "weight_variant": "fp16",
+    "threads": 4,
+    "cuda_available": false,
+    "deterministic_algorithms": true,
+    "attention": "PyTorch SDPA; slicing disabled",
+    "packages": {
+      "torch": "2.11.0+cpu",
+      "diffusers": "0.40.0",
+      "transformers": "5.21.0",
+      "numpy": "2.4.6",
+      "Pillow": "12.3.0",
+      "accelerate": "1.15.0",
+      "safetensors": "0.8.0"
+    },
+    "model": "stabilityai/sd-turbo",
+    "revision": "b261bac6fd2cf515557d5d0707481eafa0485ec2",
+    "prompt": "editorial poster concept for a robotics festival, glowing mechanical arm silhouette, deep blue and amber palette, clean composition, no text, no logo, no people"
+  },
+  "size": 192,
+  "seed": 101,
+  "style_scale": 10000.0,
+  "optimizer": "L-BFGS strong_wolfe",
+  "lr": 1.0,
+  "history_size": 50,
+  "max_iter": 40,
+  "content_layer": "relu4_2",
+  "style_layers": [
+    "relu1_1",
+    "relu2_1",
+    "relu3_1",
+    "relu4_1",
+    "relu5_1"
+  ],
+  "layer_weights": 0.2,
+  "crop": "LANCZOS, short side 192, center square",
+  "init": "content",
+  "color": "full",
+  "normalization": {
+    "mean": [
+      0.48500001430511475,
+      0.4560000002384186,
+      0.4059999883174896
+    ],
+    "std": [
+      0.2290000021457672,
+      0.2240000069141388,
+      0.22499999403953552
+    ]
+  },
+  "results": {
+    "A": {
+      "content_dist": 0.3749261498451233,
+      "style_dist": 0.5138310790061951,
+      "ssim": 0.7886943817138672,
+      "color_dist": 0.007141390349715948,
+      "seconds": 17.0401968999995,
+      "evaluations": 43,
+      "iterations": 40,
+      "ratio": 0.01,
+      "sha256_pixels": "6c194a88904ad2724d2521dd300b74a6fa3639c1312e88b7e5fd3c2c9bb4148b",
+      "losses": [
+        {
+          "content": 0.0,
+          "style_scaled": 84424.87716674805,
+          "total": 84424.875
+        },
+        {
+          "content": 8.769006729125977,
+          "style_scaled": 84158.2202911377,
+          "total": 84158.3046875
+        },
+        {
+          "content": 263.9612121582031,
+          "style_scaled": 82973.66142272949,
+          "total": 82976.3046875
+        },
+        {
+          "content": 8741.673828125,
+          "style_scaled": 76374.01580810547,
+          "total": 76461.4296875
+        },
+        {
+          "content": 374157.15625,
+          "style_scaled": 46244.17304992676,
+          "total": 49985.7421875
+        },
+        {
+          "content": 534166.9375,
+          "style_scaled": 38199.45573806763,
+          "total": 43541.125
+        },
+        {
+          "content": 703010.6875,
+          "style_scaled": 29847.69582748413,
+          "total": 36877.80078125
+        },
+        {
+          "content": 728274.5,
+          "style_scaled": 24621.918201446533,
+          "total": 31904.662109375
+        },
+        {
+          "content": 773367.375,
+          "style_scaled": 20372.774600982666,
+          "total": 28106.44921875
+        },
+        {
+          "content": 753322.375,
+          "style_scaled": 18358.17813873291,
+          "total": 25891.40234375
+        },
+        {
+          "content": 820929.375,
+          "style_scaled": 16405.436992645264,
+          "total": 24614.73046875
+        },
+        {
+          "content": 751198.625,
+          "style_scaled": 16069.215536117554,
+          "total": 23581.201171875
+        },
+        {
+          "content": 719635.375,
+          "style_scaled": 15244.18592453003,
+          "total": 22440.5390625
+        },
+        {
+          "content": 748427.5625,
+          "style_scaled": 14013.819694519043,
+          "total": 21498.09375
+        },
+        {
+          "content": 726817.9375,
+          "style_scaled": 13483.725786209106,
+          "total": 20751.904296875
+        },
+        {
+          "content": 706591.6875,
+          "style_scaled": 13073.99034500122,
+          "total": 20139.90625
+        },
+        {
+          "content": 724966.0,
+          "style_scaled": 12328.654527664185,
+          "total": 19578.314453125
+        },
+        {
+          "content": 675309.25,
+          "style_scaled": 12369.537353515625,
+          "total": 19122.62890625
+        },
+        {
+          "content": 696743.625,
+          "style_scaled": 11852.642297744751,
+          "total": 18820.078125
+        },
+        {
+          "content": 695317.875,
+          "style_scaled": 11564.092636108398,
+          "total": 18517.271484375
+        },
+        {
+          "content": 706739.125,
+          "style_scaled": 11055.150032043457,
+          "total": 18122.541015625
+        },
+        {
+          "content": 688828.25,
+          "style_scaled": 10934.773683547974,
+          "total": 17823.0546875
+        },
+        {
+          "content": 692000.6875,
+          "style_scaled": 10677.772760391235,
+          "total": 17597.779296875
+        },
+        {
+          "content": 674346.25,
+          "style_scaled": 10635.762214660645,
+          "total": 17379.224609375
+        },
+        {
+          "content": 683505.375,
+          "style_scaled": 10324.609279632568,
+          "total": 17159.6640625
+        },
+        {
+          "content": 660113.5,
+          "style_scaled": 10351.353883743286,
+          "total": 16952.48828125
+        },
+        {
+          "content": 660936.0,
+          "style_scaled": 10173.574686050415,
+          "total": 16782.93359375
+        },
+        {
+          "content": 668792.5,
+          "style_scaled": 9869.334697723389,
+          "total": 16557.259765625
+        },
+        {
+          "content": 661001.5,
+          "style_scaled": 9787.213206291199,
+          "total": 16397.2265625
+        },
+        {
+          "content": 659741.25,
+          "style_scaled": 9658.244252204895,
+          "total": 16255.65625
+        },
+        {
+          "content": 656151.5,
+          "style_scaled": 9559.804797172546,
+          "total": 16121.3193359375
+        },
+        {
+          "content": 660762.6875,
+          "style_scaled": 9380.766749382019,
+          "total": 15988.3935546875
+        },
+        {
+          "content": 639848.125,
+          "style_scaled": 9465.0799036026,
+          "total": 15863.560546875
+        },
+        {
+          "content": 652382.875,
+          "style_scaled": 9245.65315246582,
+          "total": 15769.482421875
+        },
+        {
+          "content": 654391.8125,
+          "style_scaled": 9116.44697189331,
+          "total": 15660.365234375
+        },
+        {
+          "content": 647894.0,
+          "style_scaled": 9081.053733825684,
+          "total": 15559.994140625
+        },
+        {
+          "content": 643054.5,
+          "style_scaled": 9023.97871017456,
+          "total": 15454.5234375
+        },
+        {
+          "content": 646360.1875,
+          "style_scaled": 8890.057802200317,
+          "total": 15353.6591796875
+        },
+        {
+          "content": 637484.25,
+          "style_scaled": 8882.827162742615,
+          "total": 15257.669921875
+        },
+        {
+          "content": 638899.8125,
+          "style_scaled": 8793.203830718994,
+          "total": 15182.2021484375
+        },
+        {
+          "content": 636241.0,
+          "style_scaled": 8735.556602478027,
+          "total": 15097.966796875
+        },
+        {
+          "content": 640393.1875,
+          "style_scaled": 8618.296384811401,
+          "total": 15022.2275390625
+        },
+        {
+          "content": 631894.1875,
+          "style_scaled": 8626.389503479004,
+          "total": 14945.33203125
+        }
+      ]
+    },
+    "B": {
+      "content_dist": 0.7082312107086182,
+      "style_dist": 0.35033029317855835,
+      "ssim": 0.7131178975105286,
+      "color_dist": 0.006497648544609547,
+      "seconds": 17.916507800000545,
+      "evaluations": 44,
+      "iterations": 40,
+      "ratio": 0.001,
+      "sha256_pixels": "fd67d33b77bb5b46e32d58e667c76db626f4f06e47f51affacc21d3a06c723dc",
+      "losses": [
+        {
+          "content": 0.0,
+          "style_scaled": 84424.87716674805,
+          "total": 84424.875
+        },
+        {
+          "content": 8.769006729125977,
+          "style_scaled": 84158.2202911377,
+          "total": 84158.2265625
+        },
+        {
+          "content": 263.9612121582031,
+          "style_scaled": 82973.66142272949,
+          "total": 82973.9296875
+        },
+        {
+          "content": 8857.8359375,
+          "style_scaled": 76323.98128509521,
+          "total": 76332.84375
+        },
+        {
+          "content": 436051.0,
+          "style_scaled": 44595.06034851074,
+          "total": 45031.109375
+        },
+        {
+          "content": 741357.4375,
+          "style_scaled": 35720.36027908325,
+          "total": 36461.71875
+        },
+        {
+          "content": 1172791.25,
+          "style_scaled": 27618.911266326904,
+          "total": 28791.703125
+        },
+        {
+          "content": 1454516.25,
+          "style_scaled": 22184.345722198486,
+          "total": 23638.861328125
+        },
+        {
+          "content": 1781668.0,
+          "style_scaled": 16774.89161491394,
+          "total": 18556.560546875
+        },
+        {
+          "content": 2134107.0,
+          "style_scaled": 13049.882650375366,
+          "total": 15183.990234375
+        },
+        {
+          "content": 2421561.5,
+          "style_scaled": 11196.703910827637,
+          "total": 13618.265625
+        },
+        {
+          "content": 2483228.0,
+          "style_scaled": 9647.740721702576,
+          "total": 12130.96875
+        },
+        {
+          "content": 2492664.5,
+          "style_scaled": 8961.83729171753,
+          "total": 11454.501953125
+        },
+        {
+          "content": 2518775.5,
+          "style_scaled": 7784.299254417419,
+          "total": 10303.0751953125
+        },
+        {
+          "content": 2545170.25,
+          "style_scaled": 7090.523242950439,
+          "total": 9635.693359375
+        },
+        {
+          "content": 2535167.0,
+          "style_scaled": 6693.292260169983,
+          "total": 9228.4599609375
+        },
+        {
+          "content": 2514432.25,
+          "style_scaled": 6449.91934299469,
+          "total": 8964.3515625
+        },
+        {
+          "content": 2461176.0,
+          "style_scaled": 5873.872637748718,
+          "total": 8335.048828125
+        },
+        {
+          "content": 2478254.0,
+          "style_scaled": 5318.896770477295,
+          "total": 7797.1513671875
+        },
+        {
+          "content": 2486883.5,
+          "style_scaled": 5028.161406517029,
+          "total": 7515.044921875
+        },
+        {
+          "content": 2517335.0,
+          "style_scaled": 4723.459184169769,
+          "total": 7240.7939453125
+        },
+        {
+          "content": 2501743.5,
+          "style_scaled": 4591.116309165955,
+          "total": 7092.85986328125
+        },
+        {
+          "content": 2473935.0,
+          "style_scaled": 4452.362954616547,
+          "total": 6926.2978515625
+        },
+        {
+          "content": 2452832.0,
+          "style_scaled": 4266.455173492432,
+          "total": 6719.287109375
+        },
+        {
+          "content": 2439467.25,
+          "style_scaled": 4080.1838040351868,
+          "total": 6519.6513671875
+        },
+        {
+          "content": 2445458.75,
+          "style_scaled": 3906.0184359550476,
+          "total": 6351.4775390625
+        },
+        {
+          "content": 2439072.5,
+          "style_scaled": 3833.796977996826,
+          "total": 6272.869140625
+        },
+        {
+          "content": 2437905.0,
+          "style_scaled": 3742.1858310699463,
+          "total": 6180.0908203125
+        },
+        {
+          "content": 2438056.75,
+          "style_scaled": 3609.7556352615356,
+          "total": 6047.8125
+        },
+        {
+          "content": 2409409.0,
+          "style_scaled": 3475.1540422439575,
+          "total": 5884.5634765625
+        },
+        {
+          "content": 2419079.5,
+          "style_scaled": 3332.2373032569885,
+          "total": 5751.31689453125
+        },
+        {
+          "content": 2379895.5,
+          "style_scaled": 3237.5138998031616,
+          "total": 5617.4091796875
+        },
+        {
+          "content": 2391049.75,
+          "style_scaled": 3122.211694717407,
+          "total": 5513.26171875
+        },
+        {
+          "content": 2377649.0,
+          "style_scaled": 3125.573992729187,
+          "total": 5503.22314453125
+        },
+        {
+          "content": 2383096.5,
+          "style_scaled": 3092.3154950141907,
+          "total": 5475.412109375
+        },
+        {
+          "content": 2378025.25,
+          "style_scaled": 3045.932650566101,
+          "total": 5423.9580078125
+        },
+        {
+          "content": 2362622.25,
+          "style_scaled": 2973.504364490509,
+          "total": 5336.126953125
+        },
+        {
+          "content": 2358092.5,
+          "style_scaled": 2892.2340273857117,
+          "total": 5250.32666015625
+        },
+        {
+          "content": 2338086.0,
+          "style_scaled": 2835.332453250885,
+          "total": 5173.4189453125
+        },
+        {
+          "content": 2338707.0,
+          "style_scaled": 2761.719226837158,
+          "total": 5100.42626953125
+        },
+        {
+          "content": 2331850.25,
+          "style_scaled": 2712.4613523483276,
+          "total": 5044.3115234375
+        },
+        {
+          "content": 2320592.0,
+          "style_scaled": 2705.7281136512756,
+          "total": 5026.3203125
+        },
+        {
+          "content": 2325820.5,
+          "style_scaled": 2641.6105031967163,
+          "total": 4967.43115234375
+        },
+        {
+          "content": 2323638.5,
+          "style_scaled": 2619.2879676818848,
+          "total": 4942.9267578125
+        }
+      ]
+    },
+    "A_repeat": {
+      "content_dist": 0.3749261498451233,
+      "style_dist": 0.5138310790061951,
+      "ssim": 0.7886943817138672,
+      "color_dist": 0.007141390349715948,
+      "seconds": 17.4659845999995,
+      "evaluations": 43,
+      "iterations": 40,
+      "ratio": 0.01,
+      "sha256_pixels": "6c194a88904ad2724d2521dd300b74a6fa3639c1312e88b7e5fd3c2c9bb4148b",
+      "losses": [
+        {
+          "content": 0.0,
+          "style_scaled": 84424.87716674805,
+          "total": 84424.875
+        },
+        {
+          "content": 8.769006729125977,
+          "style_scaled": 84158.2202911377,
+          "total": 84158.3046875
+        },
+        {
+          "content": 263.9612121582031,
+          "style_scaled": 82973.66142272949,
+          "total": 82976.3046875
+        },
+        {
+          "content": 8741.673828125,
+          "style_scaled": 76374.01580810547,
+          "total": 76461.4296875
+        },
+        {
+          "content": 374157.15625,
+          "style_scaled": 46244.17304992676,
+          "total": 49985.7421875
+        },
+        {
+          "content": 534166.9375,
+          "style_scaled": 38199.45573806763,
+          "total": 43541.125
+        },
+        {
+          "content": 703010.6875,
+          "style_scaled": 29847.69582748413,
+          "total": 36877.80078125
+        },
+        {
+          "content": 728274.5,
+          "style_scaled": 24621.918201446533,
+          "total": 31904.662109375
+        },
+        {
+          "content": 773367.375,
+          "style_scaled": 20372.774600982666,
+          "total": 28106.44921875
+        },
+        {
+          "content": 753322.375,
+          "style_scaled": 18358.17813873291,
+          "total": 25891.40234375
+        },
+        {
+          "content": 820929.375,
+          "style_scaled": 16405.436992645264,
+          "total": 24614.73046875
+        },
+        {
+          "content": 751198.625,
+          "style_scaled": 16069.215536117554,
+          "total": 23581.201171875
+        },
+        {
+          "content": 719635.375,
+          "style_scaled": 15244.18592453003,
+          "total": 22440.5390625
+        },
+        {
+          "content": 748427.5625,
+          "style_scaled": 14013.819694519043,
+          "total": 21498.09375
+        },
+        {
+          "content": 726817.9375,
+          "style_scaled": 13483.725786209106,
+          "total": 20751.904296875
+        },
+        {
+          "content": 706591.6875,
+          "style_scaled": 13073.99034500122,
+          "total": 20139.90625
+        },
+        {
+          "content": 724966.0,
+          "style_scaled": 12328.654527664185,
+          "total": 19578.314453125
+        },
+        {
+          "content": 675309.25,
+          "style_scaled": 12369.537353515625,
+          "total": 19122.62890625
+        },
+        {
+          "content": 696743.625,
+          "style_scaled": 11852.642297744751,
+          "total": 18820.078125
+        },
+        {
+          "content": 695317.875,
+          "style_scaled": 11564.092636108398,
+          "total": 18517.271484375
+        },
+        {
+          "content": 706739.125,
+          "style_scaled": 11055.150032043457,
+          "total": 18122.541015625
+        },
+        {
+          "content": 688828.25,
+          "style_scaled": 10934.773683547974,
+          "total": 17823.0546875
+        },
+        {
+          "content": 692000.6875,
+          "style_scaled": 10677.772760391235,
+          "total": 17597.779296875
+        },
+        {
+          "content": 674346.25,
+          "style_scaled": 10635.762214660645,
+          "total": 17379.224609375
+        },
+        {
+          "content": 683505.375,
+          "style_scaled": 10324.609279632568,
+          "total": 17159.6640625
+        },
+        {
+          "content": 660113.5,
+          "style_scaled": 10351.353883743286,
+          "total": 16952.48828125
+        },
+        {
+          "content": 660936.0,
+          "style_scaled": 10173.574686050415,
+          "total": 16782.93359375
+        },
+        {
+          "content": 668792.5,
+          "style_scaled": 9869.334697723389,
+          "total": 16557.259765625
+        },
+        {
+          "content": 661001.5,
+          "style_scaled": 9787.213206291199,
+          "total": 16397.2265625
+        },
+        {
+          "content": 659741.25,
+          "style_scaled": 9658.244252204895,
+          "total": 16255.65625
+        },
+        {
+          "content": 656151.5,
+          "style_scaled": 9559.804797172546,
+          "total": 16121.3193359375
+        },
+        {
+          "content": 660762.6875,
+          "style_scaled": 9380.766749382019,
+          "total": 15988.3935546875
+        },
+        {
+          "content": 639848.125,
+          "style_scaled": 9465.0799036026,
+          "total": 15863.560546875
+        },
+        {
+          "content": 652382.875,
+          "style_scaled": 9245.65315246582,
+          "total": 15769.482421875
+        },
+        {
+          "content": 654391.8125,
+          "style_scaled": 9116.44697189331,
+          "total": 15660.365234375
+        },
+        {
+          "content": 647894.0,
+          "style_scaled": 9081.053733825684,
+          "total": 15559.994140625
+        },
+        {
+          "content": 643054.5,
+          "style_scaled": 9023.97871017456,
+          "total": 15454.5234375
+        },
+        {
+          "content": 646360.1875,
+          "style_scaled": 8890.057802200317,
+          "total": 15353.6591796875
+        },
+        {
+          "content": 637484.25,
+          "style_scaled": 8882.827162742615,
+          "total": 15257.669921875
+        },
+        {
+          "content": 638899.8125,
+          "style_scaled": 8793.203830718994,
+          "total": 15182.2021484375
+        },
+        {
+          "content": 636241.0,
+          "style_scaled": 8735.556602478027,
+          "total": 15097.966796875
+        },
+        {
+          "content": 640393.1875,
+          "style_scaled": 8618.296384811401,
+          "total": 15022.2275390625
+        },
+        {
+          "content": 631894.1875,
+          "style_scaled": 8626.389503479004,
+          "total": 14945.33203125
+        }
+      ]
+    }
+  },
+  "repeat_pixel_sha256_match": true
+}

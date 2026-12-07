@@ -1,0 +1,4 @@
+A {'content_dist': 0.3749261498451233, 'style_dist': 0.5138310790061951, 'ssim': 0.7886943817138672, 'color_dist': 0.007141390349715948, 'seconds': 17.0401968999995, 'evaluations': 43, 'iterations': 40, 'ratio': 0.01, 'sha256_pixels': '6c194a88904ad2724d2521dd300b74a6fa3639c1312e88b7e5fd3c2c9bb4148b'}
+B {'content_dist': 0.7082312107086182, 'style_dist': 0.35033029317855835, 'ssim': 0.7131178975105286, 'color_dist': 0.006497648544609547, 'seconds': 17.916507800000545, 'evaluations': 44, 'iterations': 40, 'ratio': 0.001, 'sha256_pixels': 'fd67d33b77bb5b46e32d58e667c76db626f4f06e47f51affacc21d3a06c723dc'}
+A_repeat {'content_dist': 0.3749261498451233, 'style_dist': 0.5138310790061951, 'ssim': 0.7886943817138672, 'color_dist': 0.007141390349715948, 'seconds': 17.4659845999995, 'evaluations': 43, 'iterations': 40, 'ratio': 0.01, 'sha256_pixels': '6c194a88904ad2724d2521dd300b74a6fa3639c1312e88b7e5fd3c2c9bb4148b'}
+Repeat pixel SHA-256 match: True

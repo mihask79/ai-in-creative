@@ -19,6 +19,7 @@
 | [`LR11/`](LR11/README.md) | Базовая GAN | 1 - диск, размерность шума 32 → 8 | [Отчёт](LR11/reports/ЛР11_Отчет_вариант_1.pdf), [результаты](LR11/artifacts/results.json), [архив](LR11/artifacts/LR11_variant_1.zip) |
 | [`LR12/`](LR12/README.md) | Устойчивость обучения GAN | 1 — высокая скорость обучения, сглаживание меток | [Отчёт](LR12/reports/ЛР12_Отчет_вариант_1.pdf), [метрики](LR12/artifacts/metrics_by_seed.csv), [архив](LR12/artifacts/LR12_variant_1.zip) |
 | [`LR13/`](LR13/README.md) | Оценка изображений с помощью FID | 1 — диск, 500 → 2000 изображений | [Отчёт](LR13/reports/ЛР13_Отчет_вариант_1.pdf), [метрики](LR13/artifacts/metrics_by_seed.csv), [архив](LR13/artifacts/LR13_variant_1.zip) |
+| [`LR14/`](LR14/README.md) | Перенос художественного стиля | 1 — афиша робототехники × Хокусай, α/β: 0,01 → 0,001 | [Отчёт](LR14/reports/ЛР14_Отчет_вариант_1.pdf), [лист сравнения](LR14/out14/comparison.png), [архив](LR14/LR14_variant_1.zip) |
 
 ## Структура лабораторной работы
 
