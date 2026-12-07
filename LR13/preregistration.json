@@ -1,0 +1,13 @@
+{
+  "variant": 1,
+  "registered_local": "2026-12-07T12:34:48.933Z",
+  "timezone": "Europe/Moscow",
+  "model": "base_3000",
+  "scene": "disc",
+  "N_A": 500,
+  "N_B": 2000,
+  "seeds": [101, 102, 103, 104, 105],
+  "H1": "FID decreases by at least 20 percent of mean A and by more than 2 sample SD of A",
+  "H2": "absolute KID change is at most 2 sample SD of A",
+  "H3": "absolute fid_inf change is smaller than absolute FID change"
+}

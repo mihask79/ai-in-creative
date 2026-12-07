@@ -1,0 +1,5 @@
+snapshot 300: 1024 images
+snapshot 700: 1024 images
+snapshot 1500: 2048 images
+snapshot 3000: 2048 images
+Training and samples: 373.62 s

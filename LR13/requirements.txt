@@ -1,0 +1,7 @@
+numpy==1.26.4
+torch==2.4.1+cpu
+torchvision==0.19.1+cpu
+pytorch-fid==0.3.0
+matplotlib==3.11.2
+pillow==13.0.0
+reportlab==5.1.3

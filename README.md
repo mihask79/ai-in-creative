@@ -18,6 +18,7 @@
 | [`LR10/`](LR10/README.md) | Сравнительное исследование моделей text-to-image | 1 - SD Turbo и LCM, афиша робототехники | [Отчёт](LR10/reports/ЛР10_Отчет_вариант_1.pdf), [изображения и измерения](LR10/artifacts/), [архив](LR10/artifacts/LR10_variant_1.zip) |
 | [`LR11/`](LR11/README.md) | Базовая GAN | 1 - диск, размерность шума 32 → 8 | [Отчёт](LR11/reports/ЛР11_Отчет_вариант_1.pdf), [результаты](LR11/artifacts/results.json), [архив](LR11/artifacts/LR11_variant_1.zip) |
 | [`LR12/`](LR12/README.md) | Устойчивость обучения GAN | 1 — высокая скорость обучения, сглаживание меток | [Отчёт](LR12/reports/ЛР12_Отчет_вариант_1.pdf), [метрики](LR12/artifacts/metrics_by_seed.csv), [архив](LR12/artifacts/LR12_variant_1.zip) |
+| [`LR13/`](LR13/README.md) | Оценка изображений с помощью FID | 1 — диск, 500 → 2000 изображений | [Отчёт](LR13/reports/ЛР13_Отчет_вариант_1.pdf), [метрики](LR13/artifacts/metrics_by_seed.csv), [архив](LR13/artifacts/LR13_variant_1.zip) |
 
 ## Структура лабораторной работы
 

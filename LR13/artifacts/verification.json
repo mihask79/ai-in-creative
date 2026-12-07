@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "method": "Independent covariance eigensolver",
+  "comparisons": [
+    {
+      "n": 500,
+      "seed": 101,
+      "repeated_fid": 229.0175957869698,
+      "recorded_fid": 229.01760363893032,
+      "absolute_difference": 7.851960532434532e-06
+    },
+    {
+      "n": 2000,
+      "seed": 101,
+      "repeated_fid": 227.8925403859439,
+      "recorded_fid": 227.89254055350725,
+      "absolute_difference": 1.675633427566936e-07
+    }
+  ]
+}
