@@ -1,0 +1,49 @@
+{
+  "python": "3.11.17",
+  "torch": "2.4.1+cpu",
+  "numpy": "1.26.4",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "device": "cpu",
+  "threads": 4,
+  "train_size": 4096,
+  "test_size": 1024,
+  "data_seed": 7,
+  "configs": {
+    "A": {
+      "z": 32,
+      "gw": 1.0,
+      "bn": true,
+      "lr_g": 0.002,
+      "lr_d": 0.002,
+      "beta1": 0.9,
+      "loss": "nonsat",
+      "steps": 1000,
+      "batch": 64,
+      "n_critic": 1,
+      "smooth": 1.0,
+      "noise": 0.0,
+      "sn": false,
+      "gp": 10.0,
+      "drop": 0.0,
+      "n_train": 4096
+    },
+    "B": {
+      "z": 32,
+      "gw": 1.0,
+      "bn": true,
+      "lr_g": 0.002,
+      "lr_d": 0.002,
+      "beta1": 0.9,
+      "loss": "nonsat",
+      "steps": 1000,
+      "batch": 64,
+      "n_critic": 1,
+      "smooth": 0.9,
+      "noise": 0.0,
+      "sn": false,
+      "gp": 10.0,
+      "drop": 0.0,
+      "n_train": 4096
+    }
+  }
+}

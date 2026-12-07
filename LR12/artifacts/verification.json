@@ -1,0 +1,91 @@
+{
+  "status": "PASS",
+  "weights": [
+    {
+      "mode": "A",
+      "seed": 101,
+      "nn_psnr": 14.190982818603516,
+      "coverage": 0.0,
+      "diversity": 0.6726634502410889
+    },
+    {
+      "mode": "B",
+      "seed": 101,
+      "nn_psnr": 16.78422737121582,
+      "coverage": 0.0,
+      "diversity": 0.8289812803268433
+    },
+    {
+      "mode": "A",
+      "seed": 102,
+      "nn_psnr": 14.680074691772461,
+      "coverage": 0.0,
+      "diversity": 0.5462032556533813
+    },
+    {
+      "mode": "B",
+      "seed": 102,
+      "nn_psnr": 16.679584503173828,
+      "coverage": 0.0,
+      "diversity": 0.3165089190006256
+    },
+    {
+      "mode": "A",
+      "seed": 103,
+      "nn_psnr": 15.618868827819824,
+      "coverage": 0.0,
+      "diversity": 0.7231336832046509
+    },
+    {
+      "mode": "B",
+      "seed": 103,
+      "nn_psnr": 16.753437042236328,
+      "coverage": 0.0,
+      "diversity": 0.405877947807312
+    },
+    {
+      "mode": "A",
+      "seed": 104,
+      "nn_psnr": 15.354363441467285,
+      "coverage": 0.0,
+      "diversity": 0.3526998460292816
+    },
+    {
+      "mode": "B",
+      "seed": 104,
+      "nn_psnr": 17.729982376098633,
+      "coverage": 0.009765625,
+      "diversity": 0.779960572719574
+    },
+    {
+      "mode": "A",
+      "seed": 105,
+      "nn_psnr": 14.919073104858398,
+      "coverage": 0.0,
+      "diversity": 0.8198062777519226
+    },
+    {
+      "mode": "B",
+      "seed": 105,
+      "nn_psnr": 16.34568977355957,
+      "coverage": 0.0,
+      "diversity": 0.29435455799102783
+    }
+  ],
+  "independent_repeat_seed_101": [
+    {
+      "mode": "A",
+      "seed": 101,
+      "nn_psnr": 14.190982818603516,
+      "coverage": 0.0,
+      "diversity": 0.6726634502410889
+    },
+    {
+      "mode": "B",
+      "seed": 101,
+      "nn_psnr": 16.78422737121582,
+      "coverage": 0.0,
+      "diversity": 0.8289812803268433
+    }
+  ]
+}

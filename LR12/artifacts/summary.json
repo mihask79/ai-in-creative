@@ -1,0 +1,50 @@
+[
+  {
+    "metric": "nn_psnr",
+    "A": 14.952672576904297,
+    "s": 0.5614229276596389,
+    "B": 16.858584213256837,
+    "delta": 1.9059116363525401,
+    "ratio": 3.394787676907976,
+    "over_2s": true,
+    "tolerance": 0.5,
+    "practical": true,
+    "verdict": "помог"
+  },
+  {
+    "metric": "coverage",
+    "A": 0.0,
+    "s": 0.0,
+    "B": 0.001953125,
+    "delta": 0.001953125,
+    "ratio": "∞",
+    "over_2s": true,
+    "tolerance": 0.1,
+    "practical": false,
+    "verdict": "эффект не найден"
+  },
+  {
+    "metric": "diversity",
+    "A": 0.622901302576065,
+    "s": 0.18040633874497863,
+    "B": 0.5251366555690765,
+    "delta": -0.0977646470069885,
+    "ratio": 0.5419135917679038,
+    "over_2s": false,
+    "tolerance": 0.05,
+    "practical": true,
+    "verdict": null
+  },
+  {
+    "metric": "seconds",
+    "A": 51.493573820020536,
+    "s": 6.166543953559736,
+    "B": 47.751495940005405,
+    "delta": -3.742077880015131,
+    "ratio": 0.6068355156789171,
+    "over_2s": false,
+    "tolerance": null,
+    "practical": null,
+    "verdict": null
+  }
+]
